@@ -1,0 +1,21 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #1f2937;
+  color: white;
+}
+
+.navbar a {
+  margin-right: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar button {
+  background: #ef4444;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  cursor: pointer;
+}
